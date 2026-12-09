@@ -1,20 +1,20 @@
 {
-  "name": "pdbpp",
-  "package": "pdbpp",
-  "version": "1.0.0",
-  "title": "مكتبة pdbpp — مكتبة pdbpp للغة APL للغة APL",
-  "description": "مكتبة pdbpp للغة APL. كلمات عربية للغة APL تلف حزمة pdbpp.",
-  "entry": "pdbpp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdbpp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdbpp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdbpp"
+ "name": "pdbpp",
+ "package": "pdbpp",
+ "version": "1.0.0",
+ "title": "مكتبة pdbpp للغة APL",
+ "description": "مكتبة pdbpp للغة APL. كلمات عربية للغة APL تلف حزمة pdbpp.",
+ "entry": "pdbpp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdbpp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdbpp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdbpp"
 }
