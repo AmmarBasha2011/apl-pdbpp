@@ -3,7 +3,7 @@
  "package": "pdbpp",
  "version": "1.0.0",
  "title": "مكتبة pdbpp للغة APL",
- "description": "مكتبة pdbpp للغة APL. كلمات عربية للغة APL تلف حزمة pdbpp.",
+ "description": "مصحّح أخطاء تفاعلي بديل بأسماء عربية: الإعدادات والأوامر والخطّافات.",
  "entry": "pdbpp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
